@@ -29,8 +29,14 @@ job, and the second job is the part people quit.
   since 2026-08-20, capture included, so there is nothing to pay for here.
 - It captures into MindDory, not into Anki. If you want your cards to live in
   Anki specifically, the export workflow is still your answer.
-- It needs an MCP-compatible client. That covers Claude and Cursor today, and the
-  list keeps growing, but it is not every chat interface.
+- It needs an MCP-compatible client. That is Claude today, plus Cursor,
+  Continue, Zed and Cline. The list keeps growing, but it is not every chat
+  interface.
+- **It is not connected to ChatGPT.** OpenAI's developer mode can reach remote
+  MCP servers, and this server meets the requirements OpenAI publishes
+  (streamable HTTP, OAuth 2.1), but nobody has completed that connection end to
+  end, so nothing here claims it works. If you found this page searching for how
+  to save vocabulary out of ChatGPT, that is the honest answer today.
 
 ## Why this is not just an integration
 

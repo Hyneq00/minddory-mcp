@@ -14,7 +14,7 @@ It is transparent and opt-in: you connect MindDory yourself, and on its first re
 the assistant tells you it is connected and will add new vocabulary as you chat. It
 never captures silently, and it answers honestly if you ask what it has saved.
 
-## Turn your Claude and ChatGPT conversations into spaced-repetition flashcards
+## Turn your AI conversations into spaced-repetition flashcards
 
 This is the short version of what this server is for.
 

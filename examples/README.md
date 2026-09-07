@@ -1,4 +1,4 @@
-# Examples: turn Claude and ChatGPT conversations into flashcards
+# Examples: turn your AI conversations into flashcards
 
 Worked examples of the MindDory MCP server in use. Every example is a real
 conversation shape you can copy, not pseudocode. They assume you have already
