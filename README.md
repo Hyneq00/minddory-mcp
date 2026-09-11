@@ -49,7 +49,6 @@ with a nicer skin. See [MindDory vs Anki](https://minddory.com/vs-anki) and
 - **Endpoint:** `https://api.minddory.com/v1/brain/mcp`
 - **Transport:** streamable-http
 - **Auth:** OAuth 2.1 (magic-link sign-in)
-- **Hosting:** EU
 
 ### Add to Claude
 
