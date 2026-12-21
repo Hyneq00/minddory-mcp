@@ -1,4 +1,6 @@
 # MindDory MCP Server
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-hyneq00-minddory-mcp-4b7ec5cc/badge.svg)](https://www.tensorblock.co/mcp/servers/github-hyneq00-minddory-mcp-4b7ec5cc)
+
 
 The official [Model Context Protocol](https://modelcontextprotocol.io) server for
 **[MindDory](https://minddory.com)**, an AI flashcard and vocabulary-learning app.
